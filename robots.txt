@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://angeluisruizmata-beep.github.io/suminfo/sitemap.xml
